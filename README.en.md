@@ -17,6 +17,8 @@ A free, independent interface for Windows x64. Requires the official Stremio app
 
 [Portable ZIP](https://github.com/GooddyLife/35mm/releases/latest/download/35mm-win-x64.zip) · [Release and SHA-256](https://github.com/GooddyLife/35mm/releases/latest) · [Subtitles · PT-BR](https://github.com/GooddyLife/35mm/releases/download/v1.3.0/35mm-51s-vertical.srt)
 
+[Code signing policy](CODE_SIGNING.md) · [Privacy](PRIVACY.md)
+
 </div>
 
 ![35mm · Wildwood](docs/showcase/home.jpg)

@@ -19,6 +19,8 @@ Interface gratuita e independente para Windows x64. Requer o Stremio oficial ins
 
 [ZIP portátil](https://github.com/GooddyLife/35mm/releases/latest/download/35mm-win-x64.zip) · [SHA-256](https://github.com/GooddyLife/35mm/releases/latest) · [Legendas em PT-BR](https://github.com/GooddyLife/35mm/releases/download/v1.3.0/35mm-51s-vertical.srt)
 
+[Code signing policy](CODE_SIGNING.md) · [Política de privacidade](PRIVACY.md)
+
 </div>
 
 ![Tela inicial do 35mm com Wildwood em destaque e a lista numerada de filmes populares](docs/showcase/home.jpg)

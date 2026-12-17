@@ -17,6 +17,8 @@ Eine kostenlose, unabhängige Oberfläche für Windows x64. Erfordert die offizi
 
 [Portable ZIP-Datei](https://github.com/GooddyLife/35mm/releases/latest/download/35mm-win-x64.zip) · [Version und SHA-256](https://github.com/GooddyLife/35mm/releases/latest) · [Untertitel · PT-BR](https://github.com/GooddyLife/35mm/releases/download/v1.3.0/35mm-51s-vertical.srt)
 
+[Code signing policy](CODE_SIGNING.md) · [Privacy](PRIVACY.md)
+
 </div>
 
 ![35mm · Wildwood](docs/showcase/home.jpg)
