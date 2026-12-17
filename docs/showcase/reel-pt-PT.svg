@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 64" width="364" height="64" role="img" aria-label="35mm em 51 segundos">
+  <defs>
+    <linearGradient id="plate" x2="0" y2="1">
+      <stop stop-color="#30231f"/><stop offset="1" stop-color="#15100e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="362" height="62" rx="16" fill="url(#plate)" stroke="#ce8a53" stroke-width="1.6"/>
+  <g fill="#ffbc7b">
+    <circle cx="38" cy="32" r="16" fill="none" stroke="#ffbc7b" stroke-width="2"/>
+    <path d="M34 24.5v15l12-7.5z"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="70" y="30" font-size="18" font-weight="700" fill="#fff3e4">35mm em 51 segundos</text>
+    <text x="71" y="48" font-size="13" letter-spacing=".6" fill="#ffc486">MP4  ·  PT-BR  ·  71 MB</text>
+  </g>
+  <path d="M325 19v19m-8-8 8 8 8-8m-19 10v5h22v-5" stroke="#ffbc7b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

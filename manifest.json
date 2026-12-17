@@ -1,0 +1,41 @@
+{
+    "name": "35mm",
+    "short_name": "35mm",
+    "description": "Interface independente para Stremio",
+    "background_color": "#090909",
+    "theme_color": "#090909",
+    "orientation": "any",
+    "display": "standalone",
+    "display_override": [
+        "standalone"
+    ],
+    "id": "./",
+    "scope": "./",
+    "start_url": "./",
+    "launch_handler": {
+        "client_mode": "focus-existing"
+    },
+    "shortcuts": [
+        {
+            "name": "Search",
+            "url": "./#/search"
+        },
+        {
+            "name": "Library",
+            "url": "./#/library"
+        },
+        {
+            "name": "Continue Watching",
+            "short_name": "Continue",
+            "url": "./#/continuewatching"
+        }
+    ],
+    "icons": [
+        {
+            "src": "images/icon_512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

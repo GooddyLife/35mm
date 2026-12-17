@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 64" width="364" height="64" role="img" aria-label="Télécharger 35mm · Windows x64">
+<rect x="1" y="1" width="362" height="62" rx="16" fill="#ffba79" stroke="#ffcf91"/>
+<g fill="#211005"><path d="M24 21l11-1.5V31H24zm13-1.8 14-2V31H37zM24 33h11v11.5L24 43zm13 0h14v13.8l-14-2z"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="70" y="30" font-size="18" font-weight="700">Télécharger 35mm</text>
+<text x="71" y="48" font-size="13" letter-spacing=".6">Windows x64  ·  .exe</text></g></g>
+<path d="M325 19v19m-8-8 8 8 8-8m-19 10v5h22v-5" stroke="#211005" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>

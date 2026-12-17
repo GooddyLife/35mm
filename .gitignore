@@ -1,0 +1,14 @@
+/node_modules
+/build
+/35mm/*/bin/
+/35mm/*/obj/
+/yarn.lock
+/npm-debug.log
+.DS_Store
+.prettierignore
+
+35mm/media-source/word.npy
+35mm/media-source/shot*.jpg
+35mm/media-source/cinema-score.wav
+
+35mm/media-source/film35.wav
